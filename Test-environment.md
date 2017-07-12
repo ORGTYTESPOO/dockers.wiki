@@ -21,6 +21,10 @@ https://docs.docker.com/engine/docker-overview/
 
 https://stackify.com/top-continuous-integration-tools/
 
+Docker for AWS
+--------------
+https://www.docker.com/docker-aws
+
 Jenkins
 -------
 Build deployment processes   
