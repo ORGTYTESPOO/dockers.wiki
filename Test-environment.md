@@ -24,9 +24,9 @@ https://stackify.com/top-continuous-integration-tools/
 Install Docker on Ubuntu
 ------------------------
 
-First if you like to check docker is already installed
-`sudo apt-cache policy docker`
-Then update package database and upgrade system.
+First if you like to check docker is already installed  
+`sudo apt-cache policy docker`  
+Then update package database and upgrade system.  
 `sudo apt-get update`
 `#sudo apt-get upgrade`
 The command to install Docker from where updated database points 
@@ -41,7 +41,7 @@ To avoid using sudo command when running docker add your user name to docker gro
 sudo adduser testuser docker
 Now test that installation is properly done:
 `docker run hello-world`
-#write a Dockerfile
+Now you can write a Dockerfile.
 
 Install docker-compose
 ----------------------
