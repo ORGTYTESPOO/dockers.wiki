@@ -42,6 +42,7 @@ sudo adduser testuser docker
 Now test that installation is properly done:
 `docker run hello-world`
 #write a Dockerfile
+
 Install docker-compose
 ----------------------
 `sudo -i`                   #To install whit root rights
