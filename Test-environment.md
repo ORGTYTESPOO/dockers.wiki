@@ -21,6 +21,35 @@ https://docs.docker.com/engine/docker-overview/
 
 https://stackify.com/top-continuous-integration-tools/
 
+Install Docker on Ubuntu
+------------------------
+First if you like to check docker is already installed
+`sudo apt-cache policy docker`
+Then update package database and upgrade system.
+`sudo apt-get update`
+`#sudo apt-get upgrade`
+The command to install Docker from where updated database points 
+`sudo apt-get install docker`
+You migh want to remove remove snap, that is not needed anymore
+`sudo apt-autoremove`
+To get `docker` command
+`sudo apt-get instal docker.io`
+For `docker -v` my machine gives 1.12..6, build 78d1802
+To avoid using sudo command when running docker add your user name to docker group.
+`#sudo groupadd docker` #This is only needed if group docker does not already exists.
+sudo adduser testuser docker
+Now test that installation is properly done:
+`docker run hello-world`
+#write a Dockerfile
+Install docker-compose
+----------------------
+`sudo -i`                   #To install whit root rights
+`apt install curl`          #if curl is not installed
+`curl -L https://github.com/docker/compose/releases/download/1.14.0/docker-`
+`compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose`
+`chmod +x /usr/local/bin/docker-compose`
+`exit`                      #To restore user privileges
+
 Docker for AWS
 --------------
 https://www.docker.com/docker-aws
