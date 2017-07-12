@@ -31,13 +31,13 @@ If installation is needed update package database and maybe upgrade the system.
 `#sudo apt-get upgrade`  
 The command to install Docker from where updated database points.   
 `sudo apt-get install docker`  
-You migh want to remove remove snap, that is not needed anymore  
+You might want to remove remove snap, that is not needed anymore  
 `sudo apt-autoremove`  
 To get `docker` command  
 `sudo apt-get instal docker.io`  
 For `docker -v` my machine gives 1.12..6, build 78d1802  
 
-To avoid using sudo command when running docker add your user name to docker group. This is only needed if group docker does not already exists.  
+To avoid using sudo command when running docker, add your user name to docker group. This is only needed if group docker does not already exists.  
 `#sudo groupadd docker`   
 `sudo adduser myuser docker`  
 Now test that installation is properly done:  
