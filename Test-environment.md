@@ -44,6 +44,10 @@ Now test that installation is properly done:
 `docker run hello-world`  
 Now you can write a Dockerfile.  
 
+As an alternative you can install newest version, Docker CE following the instructions from:
+http://docks.docker.com/engine/installation/linux/docker-ce/ubuntu/  
+But remember to install all components consistently the newest versions.
+
 Install docker-compose
 ----------------------
 `sudo -i`                   #To install whit root rights  
