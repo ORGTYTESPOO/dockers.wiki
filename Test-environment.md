@@ -46,7 +46,9 @@ Now you can write a Dockerfile.
 
 As an alternative you can install newest version, Docker CE following the instructions from:
 http://docks.docker.com/engine/installation/linux/docker-ce/ubuntu/  
-But remember to install all components consistently the newest versions.
+But remember to install all components consistently the newest versions.  
+The future is open? https://www.theregister.co.uk/2017/04/21/docker_renames_open_source_code_moby/  
+http://www.tekniikkatalous.fi/kumppaniblogit/digia/dockergate-konttimaailmassa-kuohuu-6646366  
 
 Install docker-compose
 ----------------------
