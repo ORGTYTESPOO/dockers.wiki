@@ -1,28 +1,37 @@
 
-CI/CD PIPELINE - draft
-----------------------
-
-GitHub  code repository
+# CI/CD PIPELINE - draft
+Continuous Integration and Continuous Delivery  
 Jenkins  automatically trigger build. Automatically build image.
-Docker  containers to run images
+Docker  containers to run images  
 
+https://codefresh.io/blog/java_docker_pipeline/  
 
-https://codefresh.io/blog/java_docker_pipeline/
+Base Docker image: Ubuntu? OpenJDK *.war  
+Java application server:  
 
-Base Docker image: Ubuntu? OpenJDK *.war
-Java application server:
+## Possible Tools for CI/CD Pipeline
+GitHub  code repository  
+Jenkins automation server    
+Docker containers  
+  
+### Alternatives
 
-Docker
-------
-https://docs.docker.com/engine/docker-overview/
+For code:  SourceForge https://sourceforge.net/ .  
+https://en.wikipedia.org/wiki/Comparison_of_source_code_hosting_facilities  
 
--Container loosely isolated environment to run
+AWS has vast set of tools: CodePipeline,  ElasticBeanstalk  
+https://aws.amazon.com/getting-started/projects/set-up-ci-cd-pipeline/
+  
+Travis for automation  https://travis-ci.org/  
+## Docker
+https://docs.docker.com/engine/docker-overview/  
+
+-Container loosely isolated environment to run  
 
 
 https://stackify.com/top-continuous-integration-tools/
 
-Install Docker on Ubuntu
-------------------------
+### Install Docker on Ubuntu
 
 First if you like to check if Docker is already installed.  
 `sudo apt-cache policy docker`  
@@ -50,27 +59,27 @@ But remember to install all components consistently the newest versions.
 The future is open? https://www.theregister.co.uk/2017/04/21/docker_renames_open_source_code_moby/  
 http://www.tekniikkatalous.fi/kumppaniblogit/digia/dockergate-konttimaailmassa-kuohuu-6646366  
 
-Install docker-compose
-----------------------
+### Install docker-compose
+
 `sudo -i`                   #To install with root rights  
 `apt install curl`          #if curl is not installed  
 ``curl -L https://github.com/docker/compose/releases/download/1.12.0/docker-compose-`uname -s`-`uname -m` > usr/local/bin/docker-compose``  
 `chmod +x /usr/local/bin/docker-compose`  
 `exit`                      #To restore user privileges  
 
-Docker for AWS
+### Docker for AWS
 --------------
 https://www.docker.com/docker-aws
 
-Jenkins
--------
+## Jenkins
+
 Build deployment processes   
 Can be used to automate a project.
-It can build projects, run tests, detedct bugs, analyse code , deploy project.
+It can build projects, run tests, detect bugs, analyse code , deploy project.
 Continuous Deployment can be achieved in Jenkins using **Deploy to container** -plugin too.   
 Jenkins has evolved to take care of complete CI/CD pipeline and Chef integration is no more needed.    
 
-Key Features:
+### Key Features:
 
 Jenkins works as a standalone CI server, or you can turn it into a continuous delivery platform for virtually any of your projects
 Pre-built packages for Unix, Windows, and OS X ensures an easy installation process
@@ -79,12 +88,19 @@ Custom plugins for build and source code management, administrative tasks, user 
 Deployable across a network of machines, improving performance of builds and tests
 Large community with leading software brands involved in development
 
-Chef ?
-----
-writing automation scripts for admin tasks or applying policies on windows or linux machines   
+## GitHub
+GitHub is  a web service that is widely used among software developers. In this project we can use it as a source code repository.
+GitHub contains webhooks that are events. These events can be used to tell our CI server that new code has be 
+
+https://github.com/  
+https://developer.github.com/webhooks/  
+
+## Chef ?
+
+Writing automation scripts for admin tasks or applying policies on windows or Linux machines   
 the main aim of Chef is to provide an automated environment for how your infrastructure is managed, deployed, and configured — 
 
-Key Features:
+### Key Features:
 
 In-build development kit with a set of tools to automate your code infrastructure
 Transfer your apps among cloud locations with ease
@@ -92,7 +108,7 @@ Multi-manageable capabilities for managing cloud and physical servers
 Host your server API with Chef to provide a hardened layer of uptime guarantee
 
 
-Puppet
+## Puppet
 ------
 Maksullinen
 Free trial
