@@ -16,13 +16,15 @@ Docker containers
   
 ### Alternatives
 
-For code:  SourceForge https://sourceforge.net/ .  
+For code:  SourceForge https://sourceforge.net/ . Bitbucket, https://bitbucket.org/ .  
 https://en.wikipedia.org/wiki/Comparison_of_source_code_hosting_facilities  
 
 AWS has vast set of tools: CodePipeline,  ElasticBeanstalk  
 https://aws.amazon.com/getting-started/projects/set-up-ci-cd-pipeline/
   
 Travis for automation  https://travis-ci.org/  
+Or Bamboo as CI and build server (charged/free trial), https://www.atlassian.com/software/bamboo .  
+
 ## Docker
 https://docs.docker.com/engine/docker-overview/  
 
@@ -31,7 +33,7 @@ https://docs.docker.com/engine/docker-overview/
 
 https://stackify.com/top-continuous-integration-tools/
 
-### Install Docker on Ubuntu
+### Install Docker on Ubuntu Option A
 
 First if you like to check if Docker is already installed.  
 `sudo apt-cache policy docker`  
@@ -53,9 +55,29 @@ Now test that installation is properly done:
 `docker run hello-world`  
 Now you can write a Dockerfile.  
 
+### Install Docker on Ubuntu Option B
 As an alternative you can install newest version, Docker CE following the instructions from:
 http://docks.docker.com/engine/installation/linux/docker-ce/ubuntu/  
-But remember to install all components consistently the newest versions.  
+
+Set up the latest Docker repository. First get the repository keys:  
+`$ sudo apt-get update`
+`wget https://download.docker.com/linux/ubuntu/gpg`  
+`sudo apt-key add gpg`  
+Optionally you can check the repository key by  
+`sudo apt-key fingerprint 0EBFCD88`  
+And add the repository to apt list.  
+`echo "deb [arch=amd64] https://download.docker.com/linux/ubuntu xenial stable" | sudo tee -a /etc/apt/sources.list.d/docker.list`  
+Update the repository list:   
+`sudo apt-get update`
+List the alternative versions:  
+`sudo apt-cache policy docker-ce`   
+And finally install latest stable release of Docker CE and test:   
+`sudo apt-get install docker-ce`  
+`sudo docker run hello-world`
+
+
+
+But remember to install all components consistently according to the newest version.  
 The future is open? https://www.theregister.co.uk/2017/04/21/docker_renames_open_source_code_moby/  
 http://www.tekniikkatalous.fi/kumppaniblogit/digia/dockergate-konttimaailmassa-kuohuu-6646366  
 
